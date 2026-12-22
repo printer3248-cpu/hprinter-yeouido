@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://yeouido.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:2c967674f8d13d4427b402c358e6c703c7c6e120bfcca9f1f33090a8f2061ebb:ANvGM16H7lreemQleAEgWQ==
